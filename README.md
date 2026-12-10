@@ -1,2 +1,3 @@
 # demo
-this is a test my first one
+THIS IS A TEST MY FIRST REPOSITORY
+Author - Swastik Sharma
