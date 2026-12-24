@@ -1,0 +1,12 @@
+import { clock, day, esc, phoneNice, rs } from './common.js';
+import { t } from './hi.js';
+// Paying by UPI opens the customer's own app with the amount filled in. Wapsi never touches the money, and staff still mark the bill as paid.
+export const upi = b => `upi://pay?pa=${encodeURIComponent(b.upi)}&pn=${encodeURIComponent(b.shop.name)}&am=${(b.total / 100).toFixed(2)}&cu=INR&tn=${encodeURIComponent('Bill ' + b.number)}`;
+const HOW = { cash: 'Paid in cash', upi: 'Paid by UPI', card: 'Paid by card' }, row = (k, v, c = '') => v ? `<div class="${c}"><dt>${k}</dt><dd>${v}</dd></div>` : '';
+const half = b => (b.tax_pct / 2).toLocaleString('en-IN', { maximumFractionDigits: 3 }) + '%';
+// The bill as it is printed, opened on a phone or shown at the counter. The customer's name and number sit right under the bill number.
+export const slip = (b, kind = '') => `<div class="paper"><article class="slip ${kind}" aria-label="${t('Bill')} ${b.number || ''}"><header><b>${esc(b.shop.name)}</b>${b.shop.address ? `<span>${esc(b.shop.address)}</span>` : ''}${b.shop.phone ? `<span>${phoneNice(b.shop.phone)}</span>` : ''}${b.gstin ? `<span>GSTIN ${esc(b.gstin)}</span>` : ''}${b.shop.is_demo ? '<span>Sample bill, not real</span>' : ''}</header>
+<dl>${row(t('Bill'), b.number ? '#' + b.number : t('Not made yet'))}${row(t('Date'), `${day(b.created_at)}, ${clock(b.created_at)}`)}${row(t('Place'), esc(b.place))}${row(t('Name'), esc(b.name), 'who')}${row(t('Mobile'), esc(b.phone), 'who')}</dl>
+<table><thead><tr><th scope="col">${t('Item')}</th><th scope="col">${t('Qty')}</th><th scope="col">${t('Amount')}</th></tr></thead><tbody>${b.lines.map(l => `<tr><td>${esc(l.name)}</td><td>${l.qty}</td><td>${rs(l.price * l.qty)}</td></tr>`).join('')}</tbody></table>
+${b.discount || b.tax || b.round_off ? `<dl>${row(t('Items total'), rs(b.subtotal))}${row(t('Your discount'), b.discount ? '−' + rs(b.discount) : '')}${b.tax ? row(`${b.tax_in ? t('Includes') + ' ' : ''}CGST ${half(b)}`, rs(b.tax / 2)) + row(`${b.tax_in ? t('Includes') + ' ' : ''}SGST ${half(b)}`, rs(b.tax / 2)) : ''}${row(t('Rounded'), b.round_off ? (b.round_off > 0 ? '+' : '−') + rs(Math.abs(b.round_off)) : '')}</dl>` : ''}
+<p class="total"><span>${t('Total')}</span><span>${rs(b.total)}</span></p><p class="state">${b.status === 'paid' ? t(HOW[b.method] || 'Paid') : b.status === 'cancelled' ? t('Cancelled bill') : t('To pay')}</p>${b.note ? `<footer>${esc(b.note)}</footer>` : ''}</article></div>`;

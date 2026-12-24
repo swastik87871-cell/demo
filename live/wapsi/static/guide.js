@@ -1,0 +1,4 @@
+import { esc } from './common.js';
+const FOR = { ordering: 'With tables', booking: 'With bookings', checkin: 'With check-in' };
+// One chapter of the guide (guide.py). `mark` shows who a part is for, when no place is open yet.
+export const part = (p, mark) => `<section class="guide" id="g-${p.id}"><h2>${esc(p.title)}</h2><p class="lead">${esc(p.say)}</p>${p.parts.map(q => `<details ${q.open && mark !== true ? 'open' : ''}><summary>${esc(q.title)}${mark === true && q.when ? ` <span class="tag">${FOR[q.when]}</span>` : ''}</summary><ol>${q.steps.map(([what, why, say]) => `<li><b>${esc(what)}</b>${why ? `<p>${esc(why)}</p>` : ''}${say ? `<blockquote>${esc(say)}</blockquote>` : ''}</li>`).join('')}</ol>${q.go && mark !== true ? `<a class="btn sm" href="#${q.go}">Open this page</a>` : ''}</details>`).join('')}</section>`;

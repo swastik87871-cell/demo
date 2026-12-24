@@ -1,0 +1,3 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Wapsi</title><script src="glue.js"></script><script>
+(async () => { if (!parent.live) return; const d = await parent.live.call('GET', WHERE.path); let t = new TextDecoder().decode(d.body).replaceAll('="/static/', '="static/').replace(/<meta http-equiv[^>]*>/gi, '').replace('<head>', '<head><script src="glue.js"><\/script>'); if (!t.includes('glue.js')) t = '<script src="glue.js"><\/script>' + t; document.open(); document.write(t); document.close(); })();
+</script></head><body></body></html>
