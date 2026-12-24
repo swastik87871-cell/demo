@@ -32,7 +32,7 @@ export async function render(view, parts) {
 
   view.innerHTML = `
   <div class="page-head"><div><h1>Daily Planner</h1><div class="sub">${fmtDate(day, { weekday: true, year: true })} · ${relDate(day)}</div></div>
-    <div class="row"><button class="btn" data-nav="-1" aria-label="Previous day">←</button><input type="date" value="${day}" data-date>
+    <div class="row"><button class="btn" data-nav="-1" aria-label="Previous day">←</button><input type="date" value="${day}" data-date aria-label="Day">
       <button class="btn" data-nav="0">Today</button><button class="btn" data-nav="1" aria-label="Next day">→</button></div></div>
   ${tabs([['#/planner', 'Day plan'], ['#/planner/tasks', 'All tasks']], '#/planner')}
 

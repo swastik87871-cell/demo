@@ -55,7 +55,7 @@ async function catalogue(view) {
     <div class="toolbar"><input type="search" placeholder="Filter skills…" data-q style="width:220px"><div class="grow"></div><button class="btn sm" data-addcat>+ Category</button><button class="btn sm primary" data-addskill>+ Skill</button></div>
     <div class="grid g2">${cats.map(c => { const list = skills.filter(s => s.category_id === c.id); return `<div class="panel" data-cat>
       <div class="panel-head"><h2>${esc(c.name)}</h2><div class="row"><span class="muted small">${list.filter(s => s.tracking).length} active / ${list.length}</span><button class="btn ghost sm" data-editcat="${c.id}">Edit</button></div></div>
-      <div class="list">${list.map(s => `<div class="li" data-id="${s.id}" data-name="${esc(s.name.toLowerCase())}"><label class="chk" title="Actively developing"><input type="checkbox" data-track ${s.tracking ? 'checked' : ''}></label>
+      <div class="list">${list.map(s => `<div class="li" data-id="${s.id}" data-name="${esc(s.name.toLowerCase())}"><label class="chk" title="Actively developing"><input type="checkbox" data-track aria-label="Track ${esc(s.name)}" ${s.tracking ? 'checked' : ''}></label>
         <a class="t" href="#/skills/skill/${s.id}">${esc(s.name)}</a>${s.current_level !== 'Unfamiliar' ? badge(s.current_level, 'accent') : ''}</div>`).join('') || '<div class="empty">No skills.</div>'}</div></div>`; }).join('')}</div>`;
   bindGlobal(view, rerender);
   on(view, '[data-track]', 'change', async (e, t) => {
@@ -139,7 +139,7 @@ async function pathDetail(view, id) {
   <div class="grid g-main"><div class="stack">
     ${p.modules.map((m, i) => `<div class="panel ${m.locked ? 'locked' : ''}" data-mod="${m.id}"><div class="panel-head"><h2>${i + 1}. ${esc(m.title)} ${m.locked ? '<span class="badge">🔒 locked</span>' : ''}</h2>
       <div class="row"><button class="btn ghost sm" data-addles>+ Lesson</button><button class="btn ghost sm" data-editmod>Edit</button></div></div>
-      ${m.lessons.length ? `<div class="list">${m.lessons.map(l => `<div class="li ${l.done ? 'done' : ''}" data-les="${l.id}"><input type="checkbox" data-lesdone ${l.done ? 'checked' : ''} ${m.locked && !l.done ? 'disabled title="Pass the previous checkpoint first"' : ''}>
+      ${m.lessons.length ? `<div class="list">${m.lessons.map(l => `<div class="li ${l.done ? 'done' : ''}" data-les="${l.id}"><input type="checkbox" data-lesdone aria-label="Done: ${esc(l.title)}" ${l.done ? 'checked' : ''} ${m.locked && !l.done ? 'disabled title="Pass the previous checkpoint first"' : ''}>
         <span class="t"><span class="title">${esc(l.title)}</span> ${l.kind !== 'Lesson' ? badge(l.kind, 'accent') : ''}<div class="meta">${l.est_min ? fmtMin(l.est_min) : ''}${l.completed_on ? ' · done ' + fmtDate(l.completed_on) : ''}${l.resource_url ? ' · ' + linkOrText(l.resource_url, 'resource') : ''}</div></span>
         <button class="btn ghost sm" data-lesfocus title="Study this lesson">▶</button><button class="btn ghost sm" data-editles>Edit</button></div>`).join('')}</div>` : '<div class="empty">No lessons in this module.</div>'}
       ${m.checkpoint ? `<div class="callout ${m.checkpoint_passed ? 'ok' : 'warn'}" style="margin-top:10px"><b>Practical checkpoint:</b> ${esc(m.checkpoint)}

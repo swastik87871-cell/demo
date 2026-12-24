@@ -38,7 +38,6 @@ const NAV = [
   ['#/knowledge', 'knowledge', 'Knowledge Centre', 'knowledge'],
   ['label', 'Insights & system'],
   ['#/analytics', 'analytics', 'Analytics & Reviews', 'analytics'],
-  ['#/mentor', 'mentor', 'AI Mentor', 'mentor'],
   ['#/settings', 'settings', 'Settings & Backup', 'settings'],
 ];
 const PAGES = NAV.filter(n => n[0] !== 'label');
@@ -141,7 +140,7 @@ async function boot() {
   try {
     [S.schema, S.settings, S.meta] = await Promise.all([get('/schema'), get('/settings'), get('/meta')]);
   } catch (e) {
-    $('#view').innerHTML = `<div class="callout bad"><b>Cannot connect to the FORGE OS server.</b><br>Start it with <code>start-forge.bat</code> and reload this page.</div>`;
+    $('#view').innerHTML = `<div class="callout bad"><b>The sample stopped answering.</b><br>Reload this page to start it again.</div>`;
     return;
   }
   // This browser's own choice wins; a fresh browser starts from the theme saved in Settings.

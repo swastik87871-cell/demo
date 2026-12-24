@@ -58,7 +58,7 @@ export async function render(view, parts, params) {
 
   <div class="panel" style="margin-top:16px"><h2>Suggested priorities${kind === 'week' ? ' for next week' : ''}</h2>
     <ul>${a.recommendations.map(r => `<li>${esc(r)}</li>`).join('') || '<li class="muted">No rule-based suggestions: things look on track.</li>'}</ul>
-    <div class="muted small">Rule-based, from your records (each suggestion names what triggered it). Not AI-generated. For a written summary, use the <a href="#/mentor">AI Mentor</a> if configured.</div></div>
+    <div class="muted small">Rule-based, from your records (each suggestion names what triggered it). Not AI-generated.</div></div>
 
   ${kind === 'week' ? `<div class="panel" style="margin-top:16px"><div class="panel-head"><h2>Your weekly review notes</h2><span class="muted small" data-st>${review ? 'Saved' : ''}</span></div>
     <div class="form">${[['went_well', 'What went well'], ['obstacles', 'Main obstacles'], ['next_priorities', 'Priorities for next week'], ['notes', 'Other notes']].map(([k, l]) => `<label class="f"><span>${l}</span><textarea name="${k}" rows="3">${esc(review ? review[k] || '' : '')}</textarea></label>`).join('')}</div>

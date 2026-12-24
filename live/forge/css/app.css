@@ -178,6 +178,7 @@ input[type=checkbox] { appearance: none; -webkit-appearance: none; width: 18px; 
   vertical-align: middle; cursor: pointer; transition: background .15s, border-color .15s, transform .1s; }
 input[type=checkbox]::before { content: ""; width: 10px; height: 10px; background: #fff; transform: scale(0); transition: transform .15s var(--ease);
   clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%); }
+@media (pointer: coarse) { input[type=checkbox] { width: 26px; height: 26px; } }
 input[type=checkbox]:hover { border-color: var(--accent); }
 input[type=checkbox]:active { transform: scale(.9); }
 input[type=checkbox]:checked { background: var(--accent-grad); border-color: transparent; box-shadow: 0 2px 8px var(--accent-glow); }

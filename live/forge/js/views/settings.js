@@ -26,20 +26,20 @@ export async function render(view) {
         <div class="f"><span class="small muted" style="font-weight:600">Theme</span>${chips('ui_theme', [['dark', 'Dark'], ['light', 'Light']], document.documentElement.dataset.theme, { label: 'Theme' })}</div>
         <div class="f" style="margin-top:14px"><span class="small muted" style="font-weight:600">Accent colour</span>
           <div class="swatches" role="group" aria-label="Accent colour">${ACCENTS.map(([k, l, a, b]) => `<button type="button" class="swatch" data-accent="${k}" title="${l}" aria-label="${l}" aria-pressed="${k === document.documentElement.dataset.accent}" style="background:linear-gradient(135deg, ${a}, ${b})"></button>`).join('')}</div></div>
-        <p class="muted small" style="margin-top:12px">Changes apply instantly and are saved, so a new browser opens the same way.</p>
-        <button class="btn sm" data-welcome style="margin-top:4px">Run the welcome setup again</button></div>
+        <p class="muted small" style="margin-top:12px">Changes apply instantly.</p>
+        <button class="btn sm" data-welcome style="display:none">Run the welcome setup again</button></div>
       <div class="panel"><h2>Backup &amp; export</h2>
-        <p class="small muted">Your data lives in one local SQLite file. Back it up regularly, e.g. to a pen drive or cloud folder.</p>
-        <div class="row" style="margin-bottom:10px"><button class="btn primary" data-json>Download full backup (JSON)</button><button class="btn" data-snap>Create snapshot now</button></div>
-        <h4 style="margin:10px 0 6px">Import / restore from a JSON backup</h4>
-        <div class="row"><input type="file" accept=".json,application/json" data-file></div>
+        <p class="small muted">This is a sample, so your changes last until you close the page. On your own laptop, FORGE OS keeps everything in one file there.</p>
+        <div class="row" style="margin-bottom:10px"><button class="btn primary" data-json>Download full backup (JSON)</button><button class="btn" data-snap style="display:none">Create snapshot now</button></div>
+        <h4 style="display:none">Import / restore from a JSON backup</h4>
+        <div style="display:none"><input type="file" accept=".json,application/json" data-file></div>
         <div data-imp style="margin-top:8px"></div>
         <h4 style="margin:14px 0 6px">CSV export (opens in Excel)</h4>
         <div class="row">${Object.entries(S.schema.entities).map(([k, v]) => `<a class="btn ghost sm" href="/api/export/csv/${k}">${esc(v.label)}</a>`).join('')}</div></div>
-      <div class="panel"><h2>Database snapshots</h2><p class="small muted">Copies of the database file in the <code>backups</code> folder. Created manually, before every import or restore, and before schema upgrades.</p>
+      <div class="panel" style="display:none"><h2>Database snapshots</h2><p class="small muted">Copies of the database file in the <code>backups</code> folder. Created manually, before every import or restore, and before schema upgrades.</p>
         ${snaps.length ? `<div class="tbl-wrap" style="max-height:280px;overflow:auto"><table class="tbl"><thead><tr><th>File</th><th>Size</th><th>Modified</th><th></th></tr></thead><tbody>${snaps.map(s => `<tr><td class="small mono">${esc(s.name)}</td><td class="small">${s.size_kb} KB</td><td class="small">${esc(s.modified.replace('T', ' '))}</td><td class="actions">${s.name.endsWith('.db') ? `<button class="btn sm" data-restore="${esc(s.name)}">Restore</button>` : ''}</td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">No snapshots yet.</div>'}</div>
-      <div class="panel"><h2>Data location</h2><div class="kv small"><div>Database</div><div class="mono">${esc(meta.db_path)}</div><div>Backups folder</div><div class="mono">${esc(meta.backup_dir)}</div></div></div>
-      <div class="panel"><h2>AI Mentor</h2><p class="small">${meta.ai.configured ? `Configured: <b>${esc(meta.ai.provider)}</b> · model <code>${esc(meta.ai.model)}</code>.` : 'Not configured. FORGE OS works fully without it. To enable, copy <code>.env.example</code> to <code>.env</code>, add a provider, API key and model, then restart.'}</p>
+      <div class="panel" style="display:none"><h2>Data location</h2><div class="kv small"><div>Database</div><div class="mono">${esc(meta.db_path)}</div><div>Backups folder</div><div class="mono">${esc(meta.backup_dir)}</div></div></div>
+      <div class="panel" style="display:none"><h2>AI Mentor</h2><p class="small">${meta.ai.configured ? `Configured: <b>${esc(meta.ai.provider)}</b> · model <code>${esc(meta.ai.model)}</code>.` : 'Not configured. FORGE OS works fully without it. To enable, copy <code>.env.example</code> to <code>.env</code>, add a provider, API key and model, then restart.'}</p>
         <p class="muted small">API keys stay in the local <code>.env</code> file and are only used by the local server; they are never sent to the browser.</p></div>
     </div></div>`;
 

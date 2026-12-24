@@ -8,10 +8,10 @@ export class ApiErr extends Error {
 let pendingWrites = 0;
 const SAVE_TEXT = { saving: 'Saving…', saved: 'Saved', error: 'Not saved', offline: 'Offline' };
 const SAVE_TIP = {
-  saving: 'Writing your change to the database…',
-  saved: 'Every change is written to your database file as soon as you make it.',
+  saving: 'Saving your change…',
+  saved: 'This is a sample, so your changes last until you close the page.',
   error: 'Your last change was refused (see the message) and was not saved. Everything else is saved.',
-  offline: 'Cannot reach the FORGE OS server. Start it with start-forge.bat; nothing is lost.',
+  offline: 'The sample stopped answering. Reload this page to start it again.',
 };
 function saveState(s) {
   const el = document.getElementById('save-state');
@@ -32,7 +32,7 @@ export async function api(path, { method = 'GET', body, quiet = false } = {}) {
   } catch (e) {
     if (write) pendingWrites--;
     saveState('offline');
-    const err = new ApiErr('Cannot reach the FORGE OS server. Is it still running? Start it with start-forge.bat.', 0);
+    const err = new ApiErr('The sample stopped answering. Reload this page to start it again. ', 0);
     if (!quiet) toast(err.message, 'error');
     throw err;
   }
