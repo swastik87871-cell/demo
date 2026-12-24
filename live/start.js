@@ -6,21 +6,24 @@
 
   // ---- The small card while it starts, then the bar ----
   const css = document.createElement('style'); css.textContent = `
-.lv,.lv *{box-sizing:border-box;margin:0;padding:0;font:500 14px/1.4 system-ui,"Segoe UI",sans-serif;letter-spacing:0;text-transform:none}
-.lv-boot{position:fixed;inset:0;z-index:2147483000;display:grid;place-items:center;background:#0B0B0B;color:#EFEDEA;transition:opacity .45s}
-.lv-boot.off{opacity:0;pointer-events:none}.lv-in{width:min(380px,84vw);display:grid;gap:14px}
-.lv-in b{font-weight:700;font-size:26px;line-height:1.15}.lv-in p{color:#A9A59D;font-size:15px}
-.lv-line{height:12px;background:repeating-linear-gradient(90deg,#3a3732 0 9px,transparent 9px 12px)}
-.lv-line i{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,#FF5000 0 9px,transparent 9px 12px);transition:width .6s cubic-bezier(.2,.8,.2,1)}
-.lv-in a,.lv-in button{justify-self:start;color:#EFEDEA;background:none;border:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px 0}
-.lv-bar{position:fixed;left:50%;bottom:12px;z-index:2147482000;transform:translateX(-50%);display:flex;align-items:center;gap:2px;max-width:calc(100vw - 20px);background:#0B0B0B;color:#EFEDEA;box-shadow:0 0 0 1px #45413b,0 8px 30px #0006}
-.lv-bar span{padding:0 6px 0 12px;color:#A9A59D;font-size:13px}.lv-bar a,.lv-bar button{display:flex;align-items:center;min-height:40px;padding:0 13px;color:#EFEDEA;background:none;border:0;text-decoration:none;font-size:13.5px;font-weight:600;cursor:pointer;white-space:nowrap}
-.lv-bar a:hover,.lv-bar button:hover{background:#FF5000;color:#0B0B0B}.lv :focus-visible{outline:3px solid #FF5000;outline-offset:2px}
-@media(max-width:720px){.lv-bar span{display:none}}@media print{.lv{display:none!important}}@media(prefers-reduced-motion:reduce){.lv-boot,.lv-line i{transition:none}}`;
+@font-face{font-family:AnekLive;src:url(${new URL('../anek.woff2', base).href}) format("woff2");font-weight:100 800;font-display:swap}
+.lv,.lv *{box-sizing:border-box;margin:0;padding:0;font:500 17px/1.4 AnekLive,system-ui,sans-serif;letter-spacing:0;text-transform:none}
+.lv-boot{position:fixed;inset:0;z-index:2147483000;display:grid;place-items:center;overflow:hidden;background:#0C102C;color:#EDF0FB;transition:opacity .45s}
+.lv-boot.off{opacity:0;pointer-events:none}.lv-boot>img{position:absolute;left:-4%;top:-4%;width:108%;height:108%;max-width:none;object-fit:cover;object-position:0 0;filter:blur(14px) brightness(.3);animation:lv-dim .7s}@keyframes lv-dim{from{filter:none}}
+.lv-in{position:relative;width:min(480px,86vw);display:grid;gap:18px}
+.lv-in b{font-weight:800;font-size:clamp(46px,9vw,78px);line-height:.88;letter-spacing:-.045em}.lv-in p{color:#D3D9EE;font-size:19px}
+.lv-line{height:40px}.lv-line,.lv-line i{border-radius:3px;background:linear-gradient(90deg,#3A4377 0 80%,#0000 80%) 0 0/calc(100%/12) 100% round no-repeat}
+.lv-line i{display:block;height:100%;background-image:linear-gradient(90deg,#FFC24D 0 80%,#0000 80%);clip-path:inset(0 100% 0 0)}
+.lv-in a,.lv-in button{justify-self:start;color:#EDF0FB;background:none;border:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:8px 0}
+.lv-bar{position:fixed;left:50%;bottom:12px;z-index:2147482000;transform:translateX(-50%);display:flex;align-items:center;gap:2px;max-width:calc(100vw - 20px);overflow:hidden;border-radius:9px;background:#0C102C;color:#EDF0FB;box-shadow:0 0 0 1px #4A548C,0 8px 30px #0006}
+.lv-bar span{padding:2px 8px 0 12px;color:#AEB6D3;font-size:15.5px}.lv-bar a,.lv-bar button{display:flex;align-items:center;min-height:44px;padding:2px 15px 0;color:#EDF0FB;background:none;border:0;text-decoration:none;font-size:16px;font-weight:650;cursor:pointer;white-space:nowrap}
+.lv-bar a:hover,.lv-bar button:hover{background:#FF5A0A;color:#11141E}.lv :focus-visible{outline:3px solid #FF5A0A;outline-offset:-3px}
+@media(max-width:720px){.lv-bar span{display:none}}@media print{.lv{display:none!important}}@media(prefers-reduced-motion:reduce){.lv-boot{transition:none}.lv-boot>img{animation:none}}`;
   const card = document.createElement('div'); card.className = 'lv lv-boot'; card.setAttribute('role', 'status');
-  card.innerHTML = `<div class="lv-in"><b></b><p>${o.wait || 'This is the real app, running on its own Python inside your browser. The first start takes a few seconds.'}</p><div class="lv-line"><i></i></div><p class="lv-step">Starting</p></div>`; card.querySelector('b').textContent = o.name;
+  card.innerHTML = `<img src="${new URL('../rooms/' + o.id + '.webp', base).href}" alt=""><div class="lv-in"><b></b><p>${o.wait || 'This is the real app, running on its own Python inside your browser. The first start takes a few seconds.'}</p><div class="lv-line"><i></i></div><p class="lv-step">Starting</p></div>`; card.querySelector('b').textContent = o.name; card.querySelector('img').onerror = e => e.target.remove();
   document.documentElement.append(css, card); const line = card.querySelector('i'), step = card.querySelector('.lv-step'); let creep;
-  const at = (text, x) => { step.textContent = text; line.style.width = x * 100 + '%'; clearInterval(creep); if (x < 1) { let v = x; creep = setInterval(() => { v += (Math.min(.96, x + .5) - v) * .035; line.style.width = v * 100 + '%'; }, 250); } };
+  const light = x => { line.style.clipPath = `inset(0 ${100 - Math.ceil(x * 12) / 12 * 100}% 0 0)`; };   // one window at a time
+  const at = (text, x) => { step.textContent = text; light(x); clearInterval(creep); if (x < 1) { let v = x; creep = setInterval(() => { v += (Math.min(.96, x + .5) - v) * .035; light(v); }, 250); } };
   const bar = () => {
     const b = document.createElement('div'); b.className = 'lv lv-bar'; b.innerHTML = `<a href="${o.home || '../../'}#${o.anchor || o.id}">&larr; Swastik's portfolio</a><span></span>`; b.querySelector('span').textContent = o.note; if (o.keep || o.reset) { const r = document.createElement('button'); r.type = 'button'; r.textContent = 'Start again'; r.onclick = async () => { if (!confirm(o.ask || 'Clear everything in this copy and start again?')) return; await wipe(); for (const k of Object.keys(localStorage)) if (k.startsWith(o.id + '.')) localStorage.removeItem(k); location.hash = ''; location.reload(); }; b.append(r); }
     document.body.append(b);
