@@ -8,8 +8,8 @@ export class ApiErr extends Error {
 let pendingWrites = 0;
 const SAVE_TEXT = { saving: 'Saving…', saved: 'Saved', error: 'Not saved', offline: 'Offline' };
 const SAVE_TIP = {
-  saving: 'Writing your change to the database…',
-  saved: 'Every change is written to your database file as soon as you make it.',
+  saving: 'Saving your change…',
+  saved: 'Every change is saved in this browser as soon as you make it.',
   error: 'Your last change was refused (see the message) and was not saved. Everything else is saved.',
   offline: 'Cannot reach the PLANNER OS server. Start it with start-planner.bat; nothing is lost.',
 };

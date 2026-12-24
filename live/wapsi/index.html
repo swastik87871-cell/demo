@@ -3,5 +3,6 @@
 <script src="../start.js" data-app='{"id": "wapsi", "name": "Wapsi", "anchor": "wapsi", "bundle": "app.json", "packages": [], "reset": 1, "note": "Sample places. Nothing is saved or sent.", "ask": "Start the samples again from the beginning?", "wait": "This is the real app with made-up customers, running inside your browser. Starting can take up to a minute on a slow device."}'></script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wapsi: customers who come back</title>
 <meta name="description" content="Try Wapsi with a made-up cafe, salon or gym. Order as a guest, cook in the kitchen, take the payment at the counter."><link rel="icon" href="static/icon.svg">
-<style>html,body{margin:0;height:100%;background:#0B0B0B}iframe{display:block;border:0;width:100%;height:calc(100vh - 64px);height:calc(100dvh - 64px);background:#fff}</style></head>
-<body><iframe id="w" title="Wapsi"></iframe><script>addEventListener('live-ready', () => { document.getElementById('w').src = 'home.html'; });</script></body></html>
+<style>html,body{margin:0;height:100%;background:#0B0B0B}iframe{display:block;border:0;width:100%;height:calc(100vh - 64px);height:calc(100dvh - 64px);background:#fff}
+html .lv-boot:not(:has(button)){inset:auto 0 0;height:64px}html .lv-boot:not(:has(button)) .lv-in{gap:4px}html .lv-boot:not(:has(button)) :is(b,p:not(.lv-step)){display:none}</style></head>
+<body><iframe id="w" src="home.html" title="Wapsi"></iframe></body></html>

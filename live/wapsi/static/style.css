@@ -73,3 +73,5 @@
 #start { position: fixed; z-index: 30; inset: 0; display: grid; place-items: center; padding: 16px; background: rgb(18 22 42 / .86) } #start > div { width: min(400px, 100%); padding: 28px 24px 20px; border-radius: 16px; background: var(--card); color: var(--ink); text-align: center } #start .i { width: 40px; height: 40px; margin: 0 auto 12px; color: var(--blue) } #start p { margin: 6px 0 20px; color: var(--ink2) }
 
 @media print { #side, #mob, #dock, #note, .title, .note2, .tip, .qr .acts { display: none !important } .shell { display: block } #page { width: auto; padding: 0 } .qrs { grid-template-columns: 1fr 1fr; gap: 8mm } .qr { break-inside: avoid; border-color: #999; -webkit-print-color-adjust: exact; print-color-adjust: exact } .qr > svg { width: 56mm } }
+
+@media (max-width: 480px) { #tabs a { padding-inline: 9px } } @media (pointer: coarse) { .link, .name, .sample button { padding-block: 6px } }  /* the kitchen tabs were wider than a phone, and a finger needs a bigger target */

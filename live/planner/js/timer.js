@@ -27,7 +27,7 @@ export async function initTimer() {
 function render() {
   const dock = $('#timer-dock');
   const st = load();
-  clearInterval(tick);
+  clearInterval(tick); $('#qa-focus').textContent = '▶ Focus';
   if (!st) {
     dock.innerHTML = `<div class="timer"><div class="row between"><span class="lbl">Focus timer</span><span class="kbd">F</span></div>
       <button class="btn primary sm" data-t="start" style="width:100%;margin-top:6px">▶ Start focus</button></div>`;
@@ -60,6 +60,7 @@ function render() {
       if (left <= 0 && !s.notified) { s.notified = true; save(s); notify('Focus session complete', `${s.label}: ${s.plannedMin} minutes done. Stop the timer to record it.`); }
     } else { c.textContent = clock(el); sub.textContent = 'open-ended'; }
     document.title = `${c.textContent} · PLANNER OS`;
+    $('#qa-focus').textContent = c.textContent;   // on a phone the timer itself is in the closed menu
   };
   upd();
   tick = setInterval(upd, 1000);
@@ -75,7 +76,7 @@ function notify(title, body) {
 }
 
 export async function startFocus(preset = {}) {
-  if (load() && load().mode !== 'break') { toast('A focus session is already running.', 'warn'); return; }
+  if (load() && load().mode !== 'break') { innerWidth > 820 ? toast('A focus session is already running.', 'warn') : setTimeout(() => $('#sidebar').classList.add('open')); return; }
   const tasks = (await get(`/data/tasks?${new URLSearchParams({ status__in: 'Not Started,In Progress', order: 'scheduled_date' })}`));
   const subjects = await refRows('subjects');
   const skills = (await refRows('skills')).filter(s => s.tracking);

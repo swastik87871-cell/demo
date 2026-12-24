@@ -41,7 +41,7 @@ actions({
   login: async v => { const r = await api('/login', v); WHERE.href = r.role === 'kitchen' ? '/kitchen' : '/app'; }, setup: async v => { await api('/setup', v); WHERE.href = '/app#start'; },
 });
 const hash = () => { if (location.hash === '#signin') { history.replaceState(null, '', location.pathname + location.search); closeSheet(); hello.here = null; } };
-desk();
+desk(); $('#go').innerHTML = '<p>The samples are getting ready. On a slow device this can take a minute. Meanwhile, try the example below.</p>';
 try {
   hello = await api('/hello'); doors(); addEventListener('hashchange', hash); hash();
   if (hello.local) { const g = await api('/guide'); $('#guide .w').innerHTML = `<div class="head"><div><h2>Where to start</h2><p>What to do first, and how a normal day runs.</p></div></div><div class="book">${[...g.sections].sort((a, b) => (b.id === 'sell') - (a.id === 'sell')).map(p => part(p, true)).join('')}</div>`; $('#guide').hidden = $('#toguide').hidden = false; if (location.hash === '#guide') $('#guide').scrollIntoView(); }
