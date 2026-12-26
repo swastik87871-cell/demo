@@ -34,7 +34,7 @@ const STEPS = {
     }
     if (!on(phone)) return { ...guest, say: 'This round starts at the table.', go: [phone, `Sit down at ${esc(R.table)}`] };
     const hello = $('dialog.hello[open] form'), cart = $('dialog.cart[open] form'), view = $('#bar .btn');
-    if (hello) return { ...guest, say: `You just scanned the code on ${esc(R.table)}. Type your name and number, then press Show the menu.`, ...lines(hello) };
+    if (hello) return { ...guest, say: `You just scanned the code on ${esc(R.table)}. Type any name and number, then press Show the menu.`, ...lines(hello) };
     if (cart) return { ...guest, say: 'You pay after eating. Press Send to kitchen.', hit: send(cart) };
     if (view) return { ...guest, say: 'Press View order at the bottom.', hit: view };
     return store.get(`wapsi:${R.code}:visit`) && { ...guest, say: 'Press Add on something you like.', hit: see('.btn.add') };
@@ -50,7 +50,7 @@ const STEPS = {
     }
     if (!on(phone)) return { ...guest, say: 'This round starts on the booking page.', go: [phone, 'Open the booking page'] };
     const f = see('#details'), day = $('[data-do=day][aria-pressed=true]');
-    if (f) return { ...guest, say: 'Type your name and number, then press Book this time.', ...lines(f) };
+    if (f) return { ...guest, say: 'Type any name and number, then press Book this time.', ...lines(f) };
     if (see('[data-do=time]')) return { ...guest, say: 'Choose a time.', hit: see('[data-do=time]') };
     return day ? { ...guest, say: 'No time is free on this day. Choose the next one.', hit: day.nextElementSibling } : { ...guest, say: 'You opened the booking page. Choose what you would like.', hit: see('[data-do=service]') };
   },
@@ -63,7 +63,7 @@ const STEPS = {
       return { ...till, ...person() };
     }
     if (!on(door)) return { ...guest, say: 'This round starts at the entrance.', go: [door, 'Walk in'] };
-    const f = $('[data-form=checkin]'); return f && { ...guest, say: 'You scanned the code at the entrance. Type your name and number, then press Check in.', ...lines(f) };
+    const f = $('[data-form=checkin]'); return f && { ...guest, say: 'You scanned the code at the entrance. Type any name and number, then press Check in.', ...lines(f) };
   },
 };
 // The last part leads to the name that was saved
