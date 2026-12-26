@@ -24,7 +24,9 @@ for r in ask(f'users/{USER}/repos?per_page=100&sort=pushed'):
         at = c['commit']['committer']['date']; commits.append({'repo': n, 'title': c['commit']['message'].split('\n')[0], 'at': at, 'url': c['html_url']})
         d = (datetime.datetime.fromisoformat(at.replace('Z', '+00:00')) + datetime.timedelta(hours=5, minutes=30)).date().isoformat(); days[d] = days.get(d, 0) + 1   # days in India
 commits.sort(key=lambda c: c['at'], reverse=True)
-path = os.path.join(HERE, 'github.json'); new = {'repos': repos, 'commits': commits[:40], 'days': dict(sorted(days.items()))}
+me = ask(f'users/{USER}')   # kept only so that a new bio or photo brings a new picture. Never the name: it can hold my second name
+with urllib.request.urlopen(me['avatar_url'], timeout=30) as r: photo = r.headers['Last-Modified']
+path = os.path.join(HERE, 'github.json'); new = {'me': {'bio': me['bio'], 'location': me['location'], 'photo': photo}, 'repos': repos, 'commits': commits[:40], 'days': dict(sorted(days.items()))}
 try: old = json.load(open(path, encoding='utf-8'))
 except (OSError, ValueError): old = {}
 stamp = datetime.datetime.now(datetime.timezone.utc); age = (stamp - datetime.datetime.fromisoformat(old['saved'].replace('Z', '+00:00'))).days if old.get('saved') else 99
