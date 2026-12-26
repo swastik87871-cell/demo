@@ -1,15 +1,25 @@
 {
- "saved": "2026-12-24T21:56:06Z",
+ "saved": "2026-12-26T17:27:26Z",
  "repos": [
   {
    "name": "autosub",
    "about": "",
    "lang": "Python",
-   "pushed": "2026-12-24T21:49:09Z",
+   "pushed": "2026-12-24T22:32:40Z",
    "made": "2026-12-15T14:17:15Z",
    "stars": 1,
    "url": "https://github.com/swastik87871-cell/autosub",
    "open": "https://swastik87871-cell.github.io/autosub/"
+  },
+  {
+   "name": "heat-risk",
+   "about": "7-day heat-stress outlook for India as a Python package and CLI: heat index, wet-bulb, IMD heat-wave rules and safer outdoor hours.",
+   "lang": "JavaScript",
+   "pushed": "2026-12-24T22:10:52Z",
+   "made": "2026-12-15T15:07:16Z",
+   "stars": 1,
+   "url": "https://github.com/swastik87871-cell/heat-risk",
+   "open": "https://swastik87871-cell.github.io/heat-risk/"
   },
   {
    "name": "mistake-log",
@@ -20,16 +30,6 @@
    "stars": 1,
    "url": "https://github.com/swastik87871-cell/mistake-log",
    "open": "https://swastik87871-cell.github.io/mistake-log/"
-  },
-  {
-   "name": "heat-risk",
-   "about": "7-day heat-stress outlook for India as a Python package and CLI: heat index, wet-bulb, IMD heat-wave rules and safer outdoor hours.",
-   "lang": "JavaScript",
-   "pushed": "2026-12-24T20:41:39Z",
-   "made": "2026-12-15T15:07:16Z",
-   "stars": 1,
-   "url": "https://github.com/swastik87871-cell/heat-risk",
-   "open": "https://swastik87871-cell.github.io/heat-risk/"
   },
   {
    "name": "rank-compass",
@@ -63,6 +63,12 @@
   }
  ],
  "commits": [
+  {
+   "repo": "heat-risk",
+   "title": "Use the first name only",
+   "at": "2026-12-24T22:10:44Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/a544b4e79cda4dbf2846ec95aa4fed1b44b73c1a"
+  },
   {
    "repo": "mistake-log",
    "title": "Keep what another open tab saved, and show today's revisions in a tab left open overnight",
@@ -296,18 +302,12 @@
    "title": "Fix sample cue line break in README",
    "at": "2026-12-15T14:47:38Z",
    "url": "https://github.com/swastik87871-cell/autosub/commit/95bdf85da4f2c2a235a856b679b5055fdd645484"
-  },
-  {
-   "repo": "autosub",
-   "title": "Pin PyAV <16 to fix crash on fresh install; add measured results",
-   "at": "2026-12-15T14:47:24Z",
-   "url": "https://github.com/swastik87871-cell/autosub/commit/2c06e1cad7b436d74c6bbce3481cab5f4cc87bf7"
   }
  ],
  "days": {
   "2026-12-15": 40,
   "2026-12-16": 1,
   "2026-12-24": 1,
-  "2026-12-25": 3
+  "2026-12-25": 4
  }
 }
