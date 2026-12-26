@@ -1,0 +1,33 @@
+name: Refresh my GitHub page
+on:
+  schedule:
+    - cron: '23 1,7,13,19 * * *'
+  workflow_dispatch:
+  push:   # a change to this file is tried at once
+    branches: [main]
+    paths: ['.github/workflows/refresh.yml']
+permissions:
+  contents: write
+  pages: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: gh-pages   # the site lives on this branch, but GitHub starts timers only from main
+      - run: python3 tools/refresh.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: If something changed, take a new picture and save both
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          git diff --quiet github.json && exit 0
+          python3 tools/picture.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Renew my GitHub picture" github.json github.png
+          git push
+          # A robot's push does not rebuild the site by itself, so ask for it
+          curl -sS -X POST -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/pages/builds" || true
