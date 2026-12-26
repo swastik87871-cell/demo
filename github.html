@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swastik's GitHub, live</title>
+<meta name="description" content="What I'm building right now. This page updates itself from my GitHub.">
+<meta name="robots" content="noimageindex">
+<meta name="theme-color" content="#C9FF2E">
+<meta property="og:title" content="Swastik's GitHub, live">
+<meta property="og:description" content="What I'm building right now. This page updates itself.">
+<meta property="og:url" content="https://swastik87871-cell.github.io/demo/github.html">
+<meta property="og:image" content="https://swastik87871-cell.github.io/demo/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+(c => {
+  let motion; try { motion = localStorage.motion; } catch { }
+  c.add('js'); if (motion !== 'on' && matchMedia('(prefers-reduced-motion: reduce)').matches) c.add('calm');
+})(document.documentElement.classList);
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Crect width='12' height='12' fill='%23C9FF2E'/%3E%3Cpath d='M2 1h8v1H2zM1 2h10v3H1zM1 5h2v3H1zM9 5h2v3H9z' fill='%231C1A21'/%3E%3Cpath d='M3 5h6v5H3z' fill='%23D09C77'/%3E%3Cpath d='M4 6h1v2H4zM7 6h1v2H7z' fill='%230B0B0B'/%3E%3Cpath d='M0 5h1v3H0zM11 5h1v3h-1z' fill='%23FF5000'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="fira.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="anek.woff2" crossorigin>
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="ghpage">
+<svg hidden><symbol id="i-github" viewBox="0 0 12 12"><path d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h3v1h-3zM5 2h3v1h-3zM1 3h3v1h-3zM5 3h3v1h-3zM9 3h3v1h-3zM9 4h3v1h-3zM1 5h3v1h-3zM9 5h3v1h-3zM1 6h3v1h-3zM5 6h3v1h-3zM1 7h3v1h-3zM5 7h3v1h-3zM9 7h3v1h-3zM5 8h3v1h-3zM9 8h3v1h-3zM1 9h3v1h-3zM9 9h3v1h-3zM1 10h3v1h-3zM5 10h3v1h-3zM1 11h3v1h-3zM5 11h3v1h-3z"/></symbol><symbol id="i-mail" viewBox="0 0 12 12"><path d="M0 1h12v1h-12zM0 2h2v1h-2zM10 2h2v1h-2zM0 3h1v1h-1zM2 3h2v1h-2zM8 3h2v1h-2zM11 3h1v1h-1zM0 4h1v1h-1zM4 4h4v1h-4zM11 4h1v1h-1zM0 5h1v1h-1zM5 5h2v1h-2zM11 5h1v1h-1zM0 6h1v1h-1zM11 6h1v1h-1zM0 7h1v1h-1zM11 7h1v1h-1zM0 8h1v1h-1zM11 8h1v1h-1zM0 9h12v1h-12z"/></symbol></svg>
+<a class="skip" href="#news">Skip to my latest changes</a>
+<button id="pause" type="button" aria-pressed="false" aria-label="Pause the motion"><i></i></button>
+
+<main>
+<section class="gtop" data-on="lime">
+  <header>
+    <div>
+      <h1>What I'm building now</h1>
+      <p class="big" id="gh">Asking GitHub for the latest.</p>
+      <p class="live"><i></i><span id="checked" role="status">This page updates itself.</span> <span>It asks again every 5 minutes while you're here.</span></p>
+    </div>
+    <div class="spot" data-do="code" data-say="These green squares are my cousins."></div>
+  </header>
+  <p class="acts"><a class="btn" href="./">Back to my portfolio</a><a class="btn line" href="https://github.com/swastik87871-cell">Open my GitHub profile</a></p>
+</section>
+
+<section data-on="violet" aria-labelledby="t1">
+  <h2 id="t1">Every square is a day</h2>
+  <p id="window" role="status">A square lights up on days I push code.</p>
+  <div class="days" id="block" role="img" aria-label="My commits, day by day"></div>
+</section>
+
+<section data-on="pink" aria-labelledby="t2">
+  <header>
+    <div><h2 id="t2">Latest changes</h2><p>Every line opens the change on GitHub.</p></div>
+    <div class="spot" data-do="point" data-say="I read all of them. Mostly."></div>
+  </header>
+  <ul class="feed" id="news"><li>Asking GitHub.</li></ul>
+</section>
+
+<section data-on="paper" aria-labelledby="t3">
+  <h2 id="t3">All my public projects</h2>
+  <ul class="board" id="repos"><li>Asking GitHub.</li></ul>
+  <p class="acts last"><a class="btn" href="./">Back to my portfolio</a><a class="btn line" href="mailto:swastik87871@gmail.com?subject=Hello%20Swastik">Email me</a></p>
+</section>
+</main>
+
+<div id="mini"><canvas aria-hidden="true"></canvas><button type="button" aria-label="Mini me. Press to poke, drag to throw."></button><p class="bubble" aria-hidden="true"></p></div>
+<p class="sr" id="told" role="status"></p>
+<script src="vox.js"></script>
+<script src="mini.js"></script>
+<script src="github.js"></script>
+<script>
+(() => {
+  const b = document.getElementById('pause'), root = document.documentElement.classList, name = t => { b.title = t; b.setAttribute('aria-label', t); }; let off = root.contains('calm');
+  if (off) { b.setAttribute('aria-pressed', true); name('Play the motion'); }
+  b.addEventListener('click', () => { if (root.contains('calm')) { try { localStorage.motion = 'on'; } catch { } location.reload(); return; } off = !off; b.setAttribute('aria-pressed', off); name(off ? 'Play the motion' : 'Pause the motion'); root.toggle('paused', off); Me.pause(off); });
+})();
+</script>
+</body>
+</html>

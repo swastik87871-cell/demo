@@ -1,15 +1,236 @@
 <!DOCTYPE html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Swastik's projects</title>
-<meta name="description" content="Free apps that open in your browser: heat risk for your town, captions for your video, a study planner, colleges for your JEE rank and more. No sign-up.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230B0B0B'/%3E%3Cpath d='M3 4h10v2H3zM3 7h10v2H3zM3 10h6v2H3z' fill='%23FF5000'/%3E%3C/svg%3E">
-<style>body{max-width:620px;margin:0 auto;padding:32px 18px;background:#EFEDEA;color:#0B0B0B;font:18px/1.5 system-ui,"Segoe UI",sans-serif}h1{font-size:40px;line-height:1.1}ul{list-style:none;padding:0}li{border-top:2px solid;padding:14px 0}a{color:inherit;font-weight:700;font-size:22px;display:block;padding:4px 0}</style>
-<h1>Swastik's projects</h1><p>Everything here opens in your browser. No sign-up.</p>
-<ul>
-<li id="heat"><a href="/heat-risk/">Heat Risk India</a>Type a town and see 7 days of heat risk.
-<li id="autosub"><a href="/autosub/">autosub</a>Get captions for your video. Nothing is uploaded.
-<li id="forge-os"><a href="live/forge/">FORGE OS</a>Plan a whole student day. It opens with a sample student.
-<li id="planner-os"><a href="live/planner/">Planner OS</a>Plan your studies. Saved in your own browser.
-<li id="wapsi"><a href="live/wapsi/">Wapsi</a>Run a pretend cafe, salon or gym for a few minutes.
-<li id="rank"><a href="/rank-compass/">Rank Compass</a>Find colleges for your JEE rank, from official JoSAA cutoffs.
-<li id="mistake"><a href="/mistake-log/">Mistake Log</a>Revise the questions you got wrong.
-</ul></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swastik's portfolio</title>
+<meta name="description" content="I'm Swastik, a student in India who builds web apps. Seven are live and open in your browser. There is also a small me on the page that takes your orders.">
+<meta name="robots" content="noimageindex">
+<meta name="theme-color" content="#EFEDEA">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Swastik's portfolio">
+<meta property="og:description" content="Seven web apps you can open, a game, and a small me that takes your orders.">
+<meta property="og:url" content="https://swastik87871-cell.github.io/demo/">
+<meta property="og:image" content="https://swastik87871-cell.github.io/demo/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+(c => {
+  let motion; try { motion = localStorage.motion; } catch { }
+  c.add('js'); if (motion !== 'on' && matchMedia('(prefers-reduced-motion: reduce)').matches) c.add('calm');
+})(document.documentElement.classList);
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Crect width='12' height='12' fill='%23C9FF2E'/%3E%3Cpath d='M2 1h8v1H2zM1 2h10v3H1zM1 5h2v3H1zM9 5h2v3H9z' fill='%231C1A21'/%3E%3Cpath d='M3 5h6v5H3z' fill='%23D09C77'/%3E%3Cpath d='M4 6h1v2H4zM7 6h1v2H7z' fill='%230B0B0B'/%3E%3Cpath d='M0 5h1v3H0zM11 5h1v3h-1z' fill='%23FF5000'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" as="font" type="font/woff2" href="fira.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="anek.woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--icons--><svg hidden><symbol id="i-forge" viewBox="0 0 12 12"><path d="M1 1h10v1h-10zM2 2h9v1h-9zM4 3h6v1h-6zM5 4h4v1h-4zM6 5h2v1h-2zM6 6h2v1h-2zM5 7h4v1h-4zM4 8h6v1h-6zM3 9h8v1h-8zM3 10h8v1h-8z"/></symbol><symbol id="i-ember" viewBox="0 0 12 12"><path d="M5 0h1v1h-1zM5 1h2v1h-2zM4 2h3v1h-3zM3 3h4v1h-4zM9 3h1v1h-1zM2 4h5v1h-5zM8 4h2v1h-2zM2 5h10v1h-10zM1 6h11v1h-11zM1 7h4v1h-4zM7 7h5v1h-5zM1 8h3v1h-3zM8 8h4v1h-4zM1 9h3v1h-3zM8 9h3v1h-3zM2 10h3v1h-3zM7 10h3v1h-3zM3 11h6v1h-6z"/></symbol><symbol id="i-wapsi" viewBox="0 0 12 12"><path d="M4 0h1v1h-1zM7 0h1v1h-1zM3 1h1v1h-1zM6 1h1v1h-1zM4 2h1v1h-1zM7 2h1v1h-1zM1 4h8v1h-8zM1 5h10v1h-10zM1 6h8v1h-8zM10 6h1v1h-1zM1 7h8v1h-8zM10 7h1v1h-1zM1 8h10v1h-10zM2 9h6v1h-6zM1 11h10v1h-10z"/></symbol><symbol id="i-planner" viewBox="0 0 12 12"><path d="M2 0h1v1h-1zM9 0h1v1h-1zM0 1h12v1h-12zM0 2h12v1h-12zM0 3h1v1h-1zM11 3h1v1h-1zM0 4h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM0 5h1v1h-1zM8 5h2v1h-2zM11 5h1v1h-1zM0 6h1v1h-1zM2 6h1v1h-1zM7 6h2v1h-2zM11 6h1v1h-1zM0 7h1v1h-1zM2 7h2v1h-2zM6 7h2v1h-2zM11 7h1v1h-1zM0 8h1v1h-1zM3 8h4v1h-4zM11 8h1v1h-1zM0 9h1v1h-1zM4 9h2v1h-2zM11 9h1v1h-1zM0 10h1v1h-1zM11 10h1v1h-1zM0 11h12v1h-12z"/></symbol><symbol id="i-rank" viewBox="0 0 12 12"><path d="M4 0h4v1h-4zM2 1h2v1h-2zM8 1h2v1h-2zM1 2h1v1h-1zM10 2h1v1h-1zM1 3h1v1h-1zM7 3h2v1h-2zM10 3h1v1h-1zM0 4h1v1h-1zM6 4h3v1h-3zM11 4h1v1h-1zM0 5h1v1h-1zM5 5h3v1h-3zM11 5h1v1h-1zM0 6h1v1h-1zM4 6h3v1h-3zM11 6h1v1h-1zM0 7h1v1h-1zM3 7h3v1h-3zM11 7h1v1h-1zM1 8h1v1h-1zM3 8h2v1h-2zM10 8h1v1h-1zM1 9h1v1h-1zM10 9h1v1h-1zM2 10h2v1h-2zM8 10h2v1h-2zM4 11h4v1h-4z"/></symbol><symbol id="i-mistake" viewBox="0 0 12 12"><path d="M0 0h12v1h-12zM0 1h1v1h-1zM11 1h1v1h-1zM0 2h1v1h-1zM2 2h2v1h-2zM8 2h2v1h-2zM11 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM7 3h3v1h-3zM11 3h1v1h-1zM0 4h1v1h-1zM3 4h6v1h-6zM11 4h1v1h-1zM0 5h1v1h-1zM4 5h4v1h-4zM11 5h1v1h-1zM0 6h1v1h-1zM4 6h4v1h-4zM11 6h1v1h-1zM0 7h1v1h-1zM3 7h6v1h-6zM11 7h1v1h-1zM0 8h1v1h-1zM2 8h3v1h-3zM7 8h3v1h-3zM11 8h1v1h-1zM0 9h1v1h-1zM2 9h2v1h-2zM8 9h2v1h-2zM11 9h1v1h-1zM0 10h1v1h-1zM11 10h1v1h-1zM0 11h12v1h-12z"/></symbol><symbol id="i-heat" viewBox="0 0 12 12"><path d="M5 0h2v1h-2zM1 1h1v1h-1zM5 1h2v1h-2zM10 1h1v1h-1zM2 2h1v1h-1zM9 2h1v1h-1zM4 3h4v1h-4zM3 4h6v1h-6zM0 5h2v1h-2zM3 5h6v1h-6zM10 5h2v1h-2zM0 6h2v1h-2zM3 6h6v1h-6zM10 6h2v1h-2zM3 7h6v1h-6zM4 8h4v1h-4zM2 9h1v1h-1zM9 9h1v1h-1zM1 10h1v1h-1zM5 10h2v1h-2zM10 10h1v1h-1zM5 11h2v1h-2z"/></symbol><symbol id="i-autosub" viewBox="0 0 12 12"><path d="M0 0h12v1h-12zM0 1h1v1h-1zM11 1h1v1h-1zM0 2h1v1h-1zM11 2h1v1h-1zM0 3h1v1h-1zM11 3h1v1h-1zM0 4h1v1h-1zM11 4h1v1h-1zM0 5h1v1h-1zM11 5h1v1h-1zM0 6h1v1h-1zM2 6h6v1h-6zM9 6h1v1h-1zM11 6h1v1h-1zM0 7h1v1h-1zM11 7h1v1h-1zM0 8h1v1h-1zM2 8h3v1h-3zM6 8h4v1h-4zM11 8h1v1h-1zM0 9h1v1h-1zM11 9h1v1h-1zM0 10h12v1h-12z"/></symbol><symbol id="i-github" viewBox="0 0 12 12"><path d="M1 1h3v1h-3zM5 1h3v1h-3zM1 2h3v1h-3zM5 2h3v1h-3zM1 3h3v1h-3zM5 3h3v1h-3zM9 3h3v1h-3zM9 4h3v1h-3zM1 5h3v1h-3zM9 5h3v1h-3zM1 6h3v1h-3zM5 6h3v1h-3zM1 7h3v1h-3zM5 7h3v1h-3zM9 7h3v1h-3zM5 8h3v1h-3zM9 8h3v1h-3zM1 9h3v1h-3zM9 9h3v1h-3zM1 10h3v1h-3zM5 10h3v1h-3zM1 11h3v1h-3zM5 11h3v1h-3z"/></symbol><symbol id="i-skills" viewBox="0 0 12 12"><path d="M0 2h12v1h-12zM0 3h1v1h-1zM11 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM8 4h2v1h-2zM11 4h1v1h-1zM0 5h1v1h-1zM11 5h1v1h-1zM0 6h1v1h-1zM2 6h2v1h-2zM5 6h1v1h-1zM7 6h1v1h-1zM9 6h1v1h-1zM11 6h1v1h-1zM0 7h1v1h-1zM11 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h4v1h-4zM9 8h1v1h-1zM11 8h1v1h-1zM0 9h1v1h-1zM11 9h1v1h-1zM0 10h12v1h-12z"/></symbol><symbol id="i-about" viewBox="0 0 12 12"><path d="M2 0h8v1h-8zM1 1h10v1h-10zM0 2h12v1h-12zM0 3h12v1h-12zM0 4h2v1h-2zM10 4h2v1h-2zM0 5h2v1h-2zM3 5h2v1h-2zM7 5h2v1h-2zM10 5h2v1h-2zM0 6h2v1h-2zM3 6h2v1h-2zM7 6h2v1h-2zM10 6h2v1h-2zM0 7h2v1h-2zM10 7h2v1h-2zM1 8h1v1h-1zM4 8h1v1h-1zM7 8h1v1h-1zM10 8h1v1h-1zM1 9h1v1h-1zM5 9h2v1h-2zM10 9h1v1h-1zM2 10h1v1h-1zM9 10h1v1h-1zM3 11h6v1h-6z"/></symbol><symbol id="i-wins" viewBox="0 0 12 12"><path d="M1 0h10v1h-10zM0 1h2v1h-2zM3 1h6v1h-6zM10 1h2v1h-2zM0 2h1v1h-1zM3 2h6v1h-6zM11 2h1v1h-1zM0 3h2v1h-2zM3 3h6v1h-6zM10 3h2v1h-2zM1 4h10v1h-10zM3 5h6v1h-6zM4 6h4v1h-4zM5 7h2v1h-2zM5 8h2v1h-2zM4 9h4v1h-4zM3 10h6v1h-6zM3 11h6v1h-6z"/></symbol><symbol id="i-play" viewBox="0 0 12 12"><path d="M2 2h8v1h-8zM1 3h10v1h-10zM0 4h2v1h-2zM3 4h5v1h-5zM10 4h2v1h-2zM0 5h1v1h-1zM4 5h4v1h-4zM10 5h2v1h-2zM0 6h2v1h-2zM3 6h9v1h-9zM0 7h12v1h-12zM0 8h5v1h-5zM7 8h5v1h-5zM0 9h4v1h-4zM8 9h4v1h-4zM0 10h3v1h-3zM9 10h3v1h-3z"/></symbol><symbol id="i-mail" viewBox="0 0 12 12"><path d="M0 1h12v1h-12zM0 2h2v1h-2zM10 2h2v1h-2zM0 3h1v1h-1zM2 3h2v1h-2zM8 3h2v1h-2zM11 3h1v1h-1zM0 4h1v1h-1zM4 4h4v1h-4zM11 4h1v1h-1zM0 5h1v1h-1zM5 5h2v1h-2zM11 5h1v1h-1zM0 6h1v1h-1zM11 6h1v1h-1zM0 7h1v1h-1zM11 7h1v1h-1zM0 8h1v1h-1zM11 8h1v1h-1zM0 9h12v1h-12z"/></symbol><symbol id="i-lock" viewBox="0 0 12 12"><path d="M4 0h4v1h-4zM3 1h1v1h-1zM8 1h1v1h-1zM2 2h1v1h-1zM9 2h1v1h-1zM2 3h1v1h-1zM9 3h1v1h-1zM1 4h10v1h-10zM1 5h10v1h-10zM1 6h4v1h-4zM7 6h4v1h-4zM1 7h4v1h-4zM7 7h4v1h-4zM1 8h4v1h-4zM7 8h4v1h-4zM1 9h10v1h-10zM1 10h10v1h-10z"/></symbol><symbol id="i-chai" viewBox="0 0 12 12"><path d="M4 0h1v1h-1zM7 0h1v1h-1zM3 1h1v1h-1zM6 1h1v1h-1zM4 2h1v1h-1zM7 2h1v1h-1zM1 4h10v1h-10zM1 5h1v1h-1zM10 5h1v1h-1zM1 6h10v1h-10zM2 7h8v1h-8zM2 8h8v1h-8zM2 9h8v1h-8zM3 10h6v1h-6zM3 11h6v1h-6z"/></symbol><symbol id="i-beat" viewBox="0 0 12 12"><path d="M3 0h6v1h-6zM2 1h1v1h-1zM9 1h1v1h-1zM1 2h1v1h-1zM10 2h1v1h-1zM0 3h1v1h-1zM11 3h1v1h-1zM0 4h1v1h-1zM11 4h1v1h-1zM0 5h1v1h-1zM11 5h1v1h-1zM0 6h3v1h-3zM9 6h3v1h-3zM0 7h3v1h-3zM9 7h3v1h-3zM0 8h3v1h-3zM9 8h3v1h-3zM0 9h3v1h-3zM9 9h3v1h-3zM1 10h2v1h-2zM9 10h2v1h-2z"/></symbol></svg><!--/icons-->
+<a class="skip" href="#apps">Skip to my apps</a>
+<button id="pause" type="button" aria-pressed="false" aria-label="Pause the motion"><i></i></button>
+
+<main>
+<section id="top" class="top" data-on="paper">
+  <canvas id="trail" aria-hidden="true"></canvas>
+  <p class="hi" aria-hidden="true">Hi, I'm</p>
+  <h1 class="name" aria-label="Hi, I'm Swastik"><span aria-hidden="true"><b>S</b><b>W</b><b>A</b><b>S</b><b>T</b><b class="i"><i>I</i><span class="spot" data-do="stand" data-say="Swastik studies. I&nbsp;show&nbsp;off."></span></b><b>K</b></span></h1>
+  <div class="tag" id="tag">
+    <div class="strap" aria-hidden="true"></div>
+    <button type="button" class="card" id="card" aria-label="My ID card. Press to turn it over.">
+      <span class="face"><span class="pic"><img src="me.webp" width="700" height="1280" alt="Me in a dark suit" fetchpriority="high"></span><b>Swastik</b><small>Web developer</small><i class="foil"></i></span>
+      <span class="face back"><b>If found</b><small>Give me a hackathon. I'm looking for my first one.</small><i class="code" aria-hidden="true"></i><i class="foil"></i></span>
+    </button>
+  </div>
+  <div class="intro">
+    <p>I'm a student in India, preparing for JEE 2028. I build web apps. Seven are live, and you can open them now.</p>
+    <p class="acts"><a class="btn" href="#apps">Open my apps</a><a class="btn line" href="mailto:swastik87871@gmail.com?subject=Hello%20Swastik">Email me</a></p>
+  </div>
+  <form class="tasks" id="tasks">
+    <p id="tasks-t">Give mini me a task</p>
+    <div class="chips" role="group" aria-labelledby="tasks-t"><button type="button" data-task="dance">Dance</button><button type="button" data-task="code">Code</button><button type="button" data-task="flip">Flip</button><button type="button" data-task="study">Study</button><button type="button" data-task="explode">Explode</button></div>
+    <span class="type"><input id="order" aria-label="Type a task for mini me" placeholder="or type anything" maxlength="60" autocomplete="off" autocapitalize="none" enterkeyhint="go"><button>Go</button></span>
+  </form>
+</section>
+
+<div class="ribbon" aria-hidden="true"><p><span>Open the apps <i></i> Throw mini me <i></i> Draw a shirt <i></i> Hunt some bugs <i></i> Say hi <i></i> </span><span>Open the apps <i></i> Throw mini me <i></i> Draw a shirt <i></i> Hunt some bugs <i></i> Say hi <i></i> </span><span>Open the apps <i></i> Throw mini me <i></i> Draw a shirt <i></i> Hunt some bugs <i></i> Say hi <i></i> </span></p></div>
+
+<section id="apps" class="apps" data-on="ink">
+  <header>
+    <div><h2>Seven apps. All open.</h2><p>Press one and you're inside the real app. There is nothing to install.</p></div>
+    <div class="spot" data-do="point" data-say="Click one. They actually open."></div>
+  </header>
+  <ol id="grid">
+    <li style="--c:#FF5000"><a href="live/wapsi/" data-app="wapsi"><span class="led"><canvas data-board="wapsi" aria-hidden="true"></canvas></span><h3>Wapsi</h3></a><p>Brings customers back to cafes, salons and gyms. Order as a guest, cook in the kitchen, make the bill.</p><p class="tech">Python, SQLite, Claude API</p></li>
+    <li style="--c:#FFC21C"><a href="live/forge/" data-app="forge"><span class="led"><canvas data-board="forge" aria-hidden="true"></canvas></span><h3>FORGE OS</h3></a><p>Runs a student's whole day: plans, chapters, tests, habits and money. Studies stay on top.</p><p class="tech">Python, SQLite, JavaScript <a href="https://github.com/swastik87871-cell/forge-os">Code</a></p></li>
+    <li style="--c:#2FD9FF"><a href="https://swastik87871-cell.github.io/rank-compass/" data-app="rank"><span class="led"><canvas data-board="rank" aria-hidden="true"></canvas></span><h3>Rank Compass</h3></a><p>Type your JEE rank and see the seats it could get. In a 2025 test, 96.5% of its Safe seats were right.</p><p class="tech">Python, pandas, JavaScript <a href="https://github.com/swastik87871-cell/rank-compass">Code</a></p></li>
+    <li style="--c:#8E6BFF"><a href="live/planner/" data-app="planner"><span class="led"><canvas data-board="planner" aria-hidden="true"></canvas></span><h3>Planner OS</h3></a><p>FORGE, reshaped for anyone's exam. Pick JEE, NEET, CA Foundation or your own goal.</p><p class="tech">Python, SQLite, JavaScript <a href="https://github.com/swastik87871-cell/forge-os/tree/friends-edition">Code</a></p></li>
+    <li style="--c:#FF8AD1"><a href="https://swastik87871-cell.github.io/mistake-log/" data-app="mistake"><span class="led"><canvas data-board="mistake" aria-hidden="true"></canvas></span><h3>Mistake Log</h3></a><p>Save a question you got wrong. It comes back after 1, 3, 7, 21 and 60 days, until you get it right.</p><p class="tech">JavaScript, Python, Flask <a href="https://github.com/swastik87871-cell/mistake-log">Code</a></p></li>
+    <li style="--c:#FFC21C"><a href="https://swastik87871-cell.github.io/heat-risk/" data-app="heat"><span class="led"><canvas data-board="heat" aria-hidden="true"></canvas></span><h3>Heat Risk India</h3></a><p>Type any town in India and see which hours are safer for hard work outside, for the next 7 days.</p><p class="tech">Python, weather data <a href="https://github.com/swastik87871-cell/heat-risk">Code</a></p></li>
+    <li style="--c:#C9FF2E"><a href="live/autosub/" data-app="autosub"><span class="led"><canvas data-board="autosub" aria-hidden="true"></canvas></span><h3>autosub</h3></a><p>Turns the speech in a video into captions and saves the video with them on it. Nothing is uploaded.</p><p class="tech">Python, Whisper, JavaScript <a href="https://github.com/swastik87871-cell/autosub">Code</a></p></li>
+    <li style="--c:#FF5000"><a data-app="ember"><span class="led"><canvas data-board="ember" aria-hidden="true"></canvas></span><h3>FORGE OS 2.0</h3></a><p>Coming next. Type messy thoughts, and each one becomes a task with its day and time.</p><p class="tech">Python, SQLite, JavaScript. Only on my laptop for now</p></li>
+  </ol>
+</section>
+
+<section id="github" class="hub" data-on="lime">
+  <header>
+    <div><h2>Live from my GitHub</h2><p id="fresh">A picture of my profile that renews itself. Press it for my live page.</p></div>
+  </header>
+  <div class="window">
+    <div class="spot" data-do="code" data-say="These green squares are my cousins."></div>
+    <a href="github.html" class="glass" data-app="github" style="--c:#5B2BFF"><span class="barline" aria-hidden="true"><i></i><i></i><i></i><b>my github, live</b></span><img src="github.png" width="1200" height="720" alt="My GitHub profile with my projects and the days I pushed code. Opens my live page." decoding="async" loading="lazy"></a>
+    <div class="news"><h3>Latest pushes</h3><ul class="feed" id="feed" aria-live="polite"><li>Asking GitHub for the latest.</li></ul><p class="acts"><a class="btn" href="github.html">Open my live page</a></p></div>
+  </div>
+</section>
+
+<section id="skills" class="skills" data-on="violet">
+  <header>
+    <div><h2>My keyboard</h2><p>The wider the key, the more projects it's in. Press one to see which.</p></div>
+    <p class="screen" id="proof" role="status"><b>Python</b> is in all seven projects.</p>
+  </header>
+  <div class="spot s-keys" data-do="dance" data-say="Wide key, used more. Physics still loading."></div>
+  <div class="keys" id="keys">
+    <p class="kl"><i></i> Learning now</p>
+    <ul>
+      <li class="new" style="--w:2.1"><button type="button" data-note="How the models behind Claude and ChatGPT work, and how to get good answers from them. Three of my apps already use one.">LLMs</button></li>
+      <li class="new" style="--w:2.3"><button type="button" data-note="How a computer learns from examples instead of rules. autosub already uses a ready-made model.">AI and ML</button></li>
+      <li class="new" style="--w:2.1"><button type="button" data-note="A JEE 2028 subject. It comes before everything else here.">Physics</button></li>
+      <li class="new" style="--w:2.4"><button type="button" data-note="A JEE 2028 subject. I built Mistake Log for questions like these.">Chemistry</button></li>
+      <li class="new" style="--w:1.8"><button type="button" data-note="A JEE 2028 subject. Machine learning is built on it too, so it counts twice.">Maths</button></li>
+      <li class="new" style="--w:2.2"><button type="button" data-note="Why customers come back, and why they don't. Wapsi is where I practise.">Business</button></li>
+      <li class="new" style="--w:2.1"><button type="button" data-note="Budgets, saving and how money grows. FORGE OS has seven calculators that show their formula.">Finance</button></li>
+    </ul>
+    <ul>
+      <li style="--w:3.4"><button type="button" data-in="forge rank mistake heat autosub">Git and GitHub</button></li>
+      <li style="--w:2.2"><button type="button" data-in="forge wapsi planner mistake">SQLite</button></li>
+      <li style="--w:3.4"><button type="button" data-in="forge wapsi planner mistake">Servers and APIs</button></li>
+      <li style="--w:2.7"><button type="button" data-in="forge wapsi planner">Claude API</button></li>
+      <li style="--w:1.5"><button type="button" data-in="rank mistake">Flask</button></li>
+      <li style="--w:1.8"><button type="button" data-in="autosub">Whisper</button></li>
+    </ul>
+    <ul>
+      <li style="--w:3.4"><button type="button" data-in="forge wapsi planner rank mistake">HTML and CSS</button></li>
+      <li style="--w:2.7"><button type="button" data-in="rank heat">Data analysis</button></li>
+      <li style="--w:2.8"><button type="button" data-in="rank heat">GitHub Actions</button></li>
+      <li style="--w:2.7"><button type="button" data-in="wapsi mistake">Secure logins</button></li>
+      <li style="--w:3.4"><button type="button" data-in="heat autosub">Command line tools</button></li>
+    </ul>
+    <ul>
+      <li style="--w:3.4"><button type="button" data-in="forge wapsi planner rank mistake">JavaScript</button></li>
+      <li class="wide" style="--w:7.4"><button type="button" data-in="forge wapsi planner rank mistake heat autosub">Python</button></li>
+      <li class="wide" style="--w:4.2"><button type="button" data-in="forge wapsi planner rank mistake heat autosub">Testing</button></li>
+    </ul>
+    <ul class="off">
+      <li style="--w:5"><button type="button" data-note="I edit short videos and YouTube videos. I made autosub because typing captions by hand is slow.">Video editing</button></li>
+      <li style="--w:5"><button type="button" data-note="I've built simple websites, including an online shop.">Shop sites</button></li>
+      <li style="--w:5"><button type="button" data-note="FORGE OS can talk on my laptop. Its microphone is off for now.">Voice</button></li>
+    </ul>
+  </div>
+</section>
+
+<section id="about" class="about" data-on="pink">
+  <div class="mirror" id="mirror"><img src="mirror.webp" width="672" height="1000" alt="Me taking a mirror selfie in a navy sweater, shirt and tie. My phone covers half my face." decoding="async" loading="lazy"><i class="flash" aria-hidden="true"></i></div>
+  <div class="told">
+    <h2>The real me</h2>
+    <p class="big">I want to understand how businesses run, how money works, how to solve problems, and how to become independent.</p>
+    <p>My studies come first. After that, I learn by building things that people around me could use.</p>
+    <p>I build with Claude Code. I pick the problem, decide how it should work, and send it back until it holds up.</p>
+  </div>
+  <div class="spot" data-do="selfie" data-say="Same pose, fewer pixels."></div>
+</section>
+
+<section id="wins" class="wins" data-on="hot">
+  <header>
+    <div><h2>Achievements</h2><p>What I've unlocked so far, and what comes next.</p></div>
+    <div class="spot" data-do="lift" data-say="Some are locked. Don't tell the relatives."></div>
+  </header>
+  <!-- To add an internship, a hackathon or a certificate: copy one line below, change the words, and take the lock out of "slot lock".
+       Put a picture of the certificate in the folder wins/ and link it like this: <a href="wins/name.jpg">See the certificate</a> -->
+  <ul class="slots">
+    <li class="slot"><svg aria-hidden="true"><use href="#i-play"/></svg><h3>Seven apps online</h3><p>Each one opens in your browser and works. <a href="#apps">Try them</a></p><small>December 2026</small></li>
+    <li class="slot"><svg aria-hidden="true"><use href="#i-rank"/></svg><h3>96.5% right</h3><p>Of the seats Rank Compass called Safe, checked against the real 2025 results.</p><small>Rank Compass</small></li>
+    <li class="slot"><svg aria-hidden="true"><use href="#i-wapsi"/></svg><h3>96 tests pass</h3><p>Wapsi checks itself before I trust it: orders, bills, logins and reviews.</p><small>Wapsi</small></li>
+    <li class="slot lock"><svg aria-hidden="true"><use href="#i-lock"/></svg><h3>First hackathon</h3><p>Need one more in your team? <a href="#contact">Write to me</a>.</p><small>Locked</small></li>
+    <li class="slot lock"><svg aria-hidden="true"><use href="#i-lock"/></svg><h3>First internship</h3><p>I want to see how a real team builds software.</p><small>Locked</small></li>
+    <li class="slot lock"><svg aria-hidden="true"><use href="#i-lock"/></svg><h3>First certificate</h3><p>Course certificates will go here, with a picture of each one.</p><small>Locked</small></li>
+  </ul>
+  <h3 class="sub">Main quests</h3>
+  <ol class="quests">
+    <li><h4>Crack JEE 2028</h4><p>Physics, Chemistry and Maths come first. Code gets the time that's left.</p></li>
+    <li><h4>Go to hackathons</h4><p>One weekend, one team, one problem. I want to build something that works before the time runs out.</p></li>
+    <li><h4>Start a company</h4><p>One that fixes an everyday problem, the way Wapsi tries to. It works with practice data today and has no real customers yet.</p></li>
+  </ol>
+</section>
+
+<section id="play" class="play" data-on="sky">
+  <header>
+    <div><h2>Bug hunt</h2><p>Draw mini me a shirt, then go hunting with my seven apps.</p></div>
+  </header>
+  <div class="arcade">
+    <div class="maker">
+      <h3>Draw a shirt</h3>
+      <canvas id="pad" width="320" height="320" tabindex="0" role="application" aria-label="Drawing pad, 16 squares wide and 16 tall. Arrow keys move, Space fills a square."></canvas>
+      <div class="inks" id="inks" role="group" aria-label="Colours"></div>
+      <p class="acts"><button class="btn line small" id="twin" type="button" aria-pressed="true">Mirror</button><button class="btn line small" id="undo" type="button">Undo</button><button class="btn line small" id="clear" type="button">Clear</button><button class="btn line small" id="link" type="button">Copy link</button></p>
+      <p class="said" id="drawn" role="status">Mini me wears it at once. The link sends it to a friend, or to me.</p>
+    </div>
+    <div class="cabinet" id="cabinet" tabindex="-1" role="group" aria-label="Game: Bug hunt">
+      <canvas id="game" aria-hidden="true"></canvas>
+      <div class="hud" aria-hidden="true"><i class="xp" id="xp"></i><p class="foe" id="foe" hidden><b>JEE 2028</b><i></i></p><i class="hearts" id="hearts"></i><b id="score"></b><span id="best"></span></div>
+      <i class="stick" id="stick" aria-hidden="true" hidden></i>
+      <button type="button" class="mute" id="mute" aria-pressed="false" aria-label="Turn the game's sound off" hidden></button>
+      <button type="button" class="mute rest" id="rest" aria-label="Pause the game"></button>
+      <p class="sign" id="sign" aria-hidden="true"></p>
+      <div class="picks" id="picks" tabindex="-1" role="group" aria-label="Next level. Pick one card." hidden></div>
+      <div class="cover" id="cover"><h3 id="over">Bugs. Everywhere.</h3><p id="tally" role="status">You run, my seven apps do the shooting. The boss comes after one minute.</p><p class="how"><span class="hands">Mouse or arrow keys: run. Click or Space: roll.</span><span class="thumbs">Drag: run. Tap: roll.</span></p><button class="btn" id="run" type="button">Play</button><p class="acts used" id="used" hidden></p></div>
+    </div>
+    <div class="spot" data-do="paint" data-say="Draw badly. I'll wear it anyway."></div>
+  </div>
+</section>
+
+<section id="contact" class="contact" data-on="paper">
+  <div>
+    <h2>Got a problem?</h2>
+    <p class="big">Email me about it. If a small tool could fix it, I might build one.</p>
+    <p class="address" id="address">swastik87871@gmail.com</p>
+    <p class="acts"><a class="btn" href="mailto:swastik87871@gmail.com?subject=Hello%20Swastik">Email me</a><button class="btn line" id="copy" type="button">Copy my email</button></p>
+    <p class="said" id="copied" role="status"></p>
+  </div>
+  <div class="spot" data-do="post" data-say="Give it to me. I run fast."></div>
+</section>
+</main>
+
+<footer id="end" class="end" data-on="paper">
+  <p class="shout" aria-hidden="true">Say hi</p>
+  <div class="real"><img src="mirror-flash.webp" width="636" height="968" alt="Me in the mirror, in a navy sweater. The flash of my phone hides my face. A crowd walks past." decoding="async" loading="lazy"><i class="flash" aria-hidden="true"></i></div>
+  <p class="fine"><span class="spot s-end" data-do="wave" data-say="The real one is right there."></span>The numbers come from each project's own README and tests, December 2026. <a href="#top">Back to the top</a></p>
+</footer>
+
+<nav class="dock" id="dock" aria-label="Everything on this page">
+  <a href="live/wapsi/" data-app="wapsi" style="--c:#FF5000"><svg aria-hidden="true"><use href="#i-wapsi"/></svg>Wapsi</a>
+  <a href="live/forge/" data-app="forge" style="--c:#FFC21C"><svg aria-hidden="true"><use href="#i-forge"/></svg>FORGE</a>
+  <a href="https://swastik87871-cell.github.io/rank-compass/" data-app="rank" style="--c:#2FD9FF"><svg aria-hidden="true"><use href="#i-rank"/></svg>Rank</a>
+  <a href="live/planner/" data-app="planner" style="--c:#8E6BFF"><svg aria-hidden="true"><use href="#i-planner"/></svg>Planner</a>
+  <a href="https://swastik87871-cell.github.io/mistake-log/" data-app="mistake" style="--c:#FF8AD1"><svg aria-hidden="true"><use href="#i-mistake"/></svg>Mistakes</a>
+  <a href="https://swastik87871-cell.github.io/heat-risk/" data-app="heat" style="--c:#FFC21C"><svg aria-hidden="true"><use href="#i-heat"/></svg>Heat</a>
+  <a href="live/autosub/" data-app="autosub" style="--c:#C9FF2E"><svg aria-hidden="true"><use href="#i-autosub"/></svg>autosub</a>
+  <span class="cut"></span>
+  <a href="#github"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+  <a href="#skills"><svg aria-hidden="true"><use href="#i-skills"/></svg>Skills</a>
+  <a href="#about"><svg aria-hidden="true"><use href="#i-about"/></svg>About</a>
+  <a href="#wins"><svg aria-hidden="true"><use href="#i-wins"/></svg>Wins</a>
+  <a href="#play"><svg aria-hidden="true"><use href="#i-play"/></svg>Play</a>
+  <a href="#contact"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+</nav>
+
+<div id="mini"><canvas aria-hidden="true"></canvas><button type="button" aria-label="Mini me. Press to poke, drag to throw."></button><p class="bubble" aria-hidden="true"></p></div>
+<p class="sr" id="told" role="status"></p>
+
+<script src="vox.js"></script>
+<script src="mini.js"></script>
+<script src="boards.js"></script>
+<script src="crowd.js"></script>
+<script src="github.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

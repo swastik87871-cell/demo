@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A shirt for mini me</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#2FD9FF">
+<script>
+(c => {
+  let motion; try { motion = localStorage.motion; } catch { }
+  c.add('js'); if (motion !== 'on' && matchMedia('(prefers-reduced-motion: reduce)').matches) c.add('calm');
+})(document.documentElement.classList);
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Crect width='12' height='12' fill='%23C9FF2E'/%3E%3Cpath d='M2 1h8v1H2zM1 2h10v3H1zM1 5h2v3H1zM9 5h2v3H9z' fill='%231C1A21'/%3E%3Cpath d='M3 5h6v5H3z' fill='%23D09C77'/%3E%3Cpath d='M4 6h1v2H4zM7 6h1v2H7z' fill='%230B0B0B'/%3E%3Cpath d='M0 5h1v3H0zM11 5h1v3h-1z' fill='%23FF5000'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="ghpage">
+<button id="pause" type="button" aria-pressed="false" aria-label="Pause the motion"><i></i></button>
+<main>
+<section class="gtop shirt" data-on="sky">
+  <header>
+    <div>
+      <h1 id="say">A visitor drew a shirt</h1>
+      <p class="big" id="more">It was made on my drawing pad and nobody has checked it. It may not be nice.</p>
+      <p class="acts"><button class="btn" id="show" type="button">Show it</button><a class="btn line" href="./#play">Draw your own</a></p>
+    </div>
+    <div class="spot" data-do="wave" data-say="Fashion delivery."></div>
+  </header>
+  <canvas id="shown" width="640" height="640" role="img" aria-label="The visitor's drawing, 16 squares wide and 16 tall" hidden></canvas>
+</section>
+</main>
+
+<div id="mini"><canvas aria-hidden="true"></canvas><button type="button" aria-label="Mini me. Press to poke, drag to throw."></button><p class="bubble" aria-hidden="true"></p></div>
+<p class="sr" id="told" role="status"></p>
+<script src="vox.js"></script>
+<script src="mini.js"></script>
+<script>
+(() => {
+  // The drawing stands after the # in the link: 16 by 16 squares, 4 bits each (main.js writes it). Anything else is ignored.
+  const at = id => document.getElementById(id), INKS = ['#FFFFFF', '#0B0B0B', '#FF5000', '#C9FF2E', '#5B2BFF', '#FF8AD1', '#2FD9FF', '#FFC21C'];
+  const read = () => { const m = /^#([\w-]{171})$/.exec(location.hash.slice(0, 200)); if (!m) return null; const s = atob(m[1].replace(/-/g, '+').replace(/_/g, '/')), o = []; for (let i = 0; i < 128; i++) o.push(s.charCodeAt(i) >> 4, s.charCodeAt(i) & 15); return o.every(v => v < 8) ? o : null; };
+  const reset = () => { const ok = !!read(); at('shown').hidden = true; at('show').hidden = at('more').hidden = !ok; at('say').textContent = ok ? 'A visitor drew a shirt' : 'No shirt in this link'; Me.wear([], []); };
+  at('show').addEventListener('click', () => {
+    const cells = read(); if (!cells) return reset(); const c = at('shown'), g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, 640, 640);
+    cells.forEach((v, i) => { if (v) { g.fillStyle = INKS[v]; g.fillRect(i % 16 * 40, (i >> 4) * 40, 40, 40); } });
+    c.hidden = false; at('show').hidden = at('more').hidden = true; at('say').textContent = 'Here it is'; Me.wear(cells, INKS.map(x => parseInt(x.slice(1), 16))); Me.measure?.(); Me.order('dance');
+  });
+  addEventListener('hashchange', reset); reset();
+})();
+</script>
+<script>
+(() => {
+  const b = document.getElementById('pause'), root = document.documentElement.classList, name = t => { b.title = t; b.setAttribute('aria-label', t); }; let off = root.contains('calm');
+  if (off) { b.setAttribute('aria-pressed', true); name('Play the motion'); }
+  b.addEventListener('click', () => { if (root.contains('calm')) { try { localStorage.motion = 'on'; } catch { } location.reload(); return; } off = !off; b.setAttribute('aria-pressed', off); name(off ? 'Play the motion' : 'Pause the motion'); root.toggle('paused', off); Me.pause(off); });
+})();
+</script>
+</body>
+</html>

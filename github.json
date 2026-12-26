@@ -1,0 +1,313 @@
+{
+ "saved": "2026-12-24T21:56:06Z",
+ "repos": [
+  {
+   "name": "autosub",
+   "about": "",
+   "lang": "Python",
+   "pushed": "2026-12-24T21:49:09Z",
+   "made": "2026-12-15T14:17:15Z",
+   "stars": 1,
+   "url": "https://github.com/swastik87871-cell/autosub",
+   "open": "https://swastik87871-cell.github.io/autosub/"
+  },
+  {
+   "name": "mistake-log",
+   "about": "JEE mistake log with spaced revision and weak-spot stats. Free, no sign-up, runs in the browser.",
+   "lang": "JavaScript",
+   "pushed": "2026-12-24T20:41:40Z",
+   "made": "2026-12-15T14:23:21Z",
+   "stars": 1,
+   "url": "https://github.com/swastik87871-cell/mistake-log",
+   "open": "https://swastik87871-cell.github.io/mistake-log/"
+  },
+  {
+   "name": "heat-risk",
+   "about": "7-day heat-stress outlook for India as a Python package and CLI: heat index, wet-bulb, IMD heat-wave rules and safer outdoor hours.",
+   "lang": "JavaScript",
+   "pushed": "2026-12-24T20:41:39Z",
+   "made": "2026-12-15T15:07:16Z",
+   "stars": 1,
+   "url": "https://github.com/swastik87871-cell/heat-risk",
+   "open": "https://swastik87871-cell.github.io/heat-risk/"
+  },
+  {
+   "name": "rank-compass",
+   "about": "JoSAA seat predictor from official closing ranks (IIT, NIT, IIIT, GFTI), backtested",
+   "lang": "Python",
+   "pushed": "2026-12-24T20:41:37Z",
+   "made": "2026-12-15T14:56:54Z",
+   "stars": 1,
+   "url": "https://github.com/swastik87871-cell/rank-compass",
+   "open": "https://swastik87871-cell.github.io/rank-compass/"
+  },
+  {
+   "name": "forge-os",
+   "about": "Local-first study and life planner for JEE students. Runs on your own laptop; your data stays private.",
+   "lang": "Python",
+   "pushed": "2026-12-16T18:52:24Z",
+   "made": "2026-12-16T06:21:48Z",
+   "stars": 0,
+   "url": "https://github.com/swastik87871-cell/forge-os",
+   "open": "https://swastik87871-cell.github.io/demo/live/forge/"
+  },
+  {
+   "name": "mistake-log-server",
+   "about": "JEE mistake log with spaced revision: Flask + SQLite backend with accounts, JSON API and tests",
+   "lang": "Python",
+   "pushed": "2026-12-15T14:45:08Z",
+   "made": "2026-12-15T14:44:48Z",
+   "stars": 1,
+   "url": "https://github.com/swastik87871-cell/mistake-log-server",
+   "open": ""
+  }
+ ],
+ "commits": [
+  {
+   "repo": "mistake-log",
+   "title": "Keep what another open tab saved, and show today's revisions in a tab left open overnight",
+   "at": "2026-12-24T20:39:34Z",
+   "url": "https://github.com/swastik87871-cell/mistake-log/commit/7505c3d48d9985c2e402130d36df03bc71170d20"
+  },
+  {
+   "repo": "rank-compass",
+   "title": "Show the closing rank on phones, and say so when the cutoffs cannot load",
+   "at": "2026-12-24T20:37:14Z",
+   "url": "https://github.com/swastik87871-cell/rank-compass/commit/a7bb5f4d8be50d4b91948db0b5f69d9a07421d52"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Website: tap an hour for its numbers, and see a real hot week in winter",
+   "at": "2026-12-24T20:35:22Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/ef425bcdd41609dafadac9e3df8be1946e2d38c3"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Bring back the website, without the daily all-India table",
+   "at": "2026-12-24T16:19:08Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/0dce87e7c96bff1840f2a30f34e2d20b6a4b1e7c"
+  },
+  {
+   "repo": "forge-os",
+   "title": "FORGE OS: local-first study and life planner for JEE",
+   "at": "2026-12-16T06:21:16Z",
+   "url": "https://github.com/swastik87871-cell/forge-os/commit/68c50385f8fa65c4e273f36408f02c0e4d0b20a2"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Release workflow: drop the removed JS test",
+   "at": "2026-12-15T16:20:02Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/9140305b47e7bf7caa925867e2f2355476683ee6"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Remove the website; Heat Risk India is now the Python package and CLI only",
+   "at": "2026-12-15T16:19:52Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/80331ca6728e79c7e3963b665fa26754fcdb6b2f"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Across India: break ties by number of hot days; truncate long city names",
+   "at": "2026-12-15T15:50:02Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/37fbffaec6b9ed85ddbb431b0110ff9e1f3b830c"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Website: Across India 3-day snapshot, built daily in CI",
+   "at": "2026-12-15T15:39:24Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/62f8871e24028028b776922253b6fce2b18a8e70"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Release 1.1.0",
+   "at": "2026-12-15T15:34:46Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/9d8ad33f6715e2e74f0fd726d6f2beec83a9696a"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "README: Shimla elevation spot check",
+   "at": "2026-12-15T15:34:37Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/f36a681e36427885a560c85c89f734a3a2fb5657"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Validation: add Mumbai (coastal) and Shimla (hills); document grid failure in hills",
+   "at": "2026-12-15T15:34:24Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/0dac660f2a84af6782d8b62ae64988b1e90d1106"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "README: what the project shows; accessibility scan result",
+   "at": "2026-12-15T15:33:56Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/f31eccbbf65718a2d7b457956250d14b45e1f84d"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "CLI --json output; ruff lint in CI; docs",
+   "at": "2026-12-15T15:32:48Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/c5178d9521a39ee21fa1336ef2ecf5f440d0ed97"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "CI: upload and deploy Pages in separate jobs (fixes flaky 'Found 0 artifacts')",
+   "at": "2026-12-15T15:30:43Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/57b437b121eca146e4d50924f045ac82c3fedf4f"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Service worker: pre-cache the app on first visit",
+   "at": "2026-12-15T15:29:56Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/de163eb48a29863e5759fb75e1af30e93cebd48c"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Offline support: saved last forecast, service worker, installable manifest",
+   "at": "2026-12-15T15:26:25Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/7841d3c95f2b342961690917d92bca3f08ffa383"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "README: real CLI output; HOW_IT_WORKS warm night",
+   "at": "2026-12-15T15:25:00Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/94443dc18eb9d8d92328dacef12187e8475f7356"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "IMD warm-night rule (Python + JS + web + validation)",
+   "at": "2026-12-15T15:24:34Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/c434a83ab1ae2799f2d03b9be5caf017951cc2a7"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Shareable links and WhatsApp share button",
+   "at": "2026-12-15T15:23:20Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/33f0f50bf8c383c0e3a3e8f9691d8dd7fbcc3638"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Docs: phone + Hindi screenshot",
+   "at": "2026-12-15T15:22:23Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/26503036c011b4c31879b560350fc5fd345b017f"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Show the forecast immediately; add normals when they arrive",
+   "at": "2026-12-15T15:22:08Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/df377acdb24fd3d86a1967ed4b07a7471548bfa5"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Pages: deploy on manual runs too; one deploy at a time",
+   "at": "2026-12-15T15:20:01Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/c9fac96d3407d8cf11933961cfb2061c1af78c6c"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Fix: geocoding country filter (countryCode), drop non-Indian places; test",
+   "at": "2026-12-15T15:18:39Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/f5745aec0a9a3e00173978432902b476794e720e"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Cache-bust JS/CSS on each deploy",
+   "at": "2026-12-15T15:17:22Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/0b7cbd5bea1ba82ffb5645f6c4499bdbc5a4698d"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "README: wheel file name",
+   "at": "2026-12-15T15:16:50Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/071221451f66dabddaeb22da4b8868573ce2cc79"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Release workflow: tests, build, tag and publish a GitHub Release",
+   "at": "2026-12-15T15:16:15Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/25632f17f6b059161155dc92e38c750c708df2b7"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "SPDX license field",
+   "at": "2026-12-15T15:15:58Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/431f013a1e41ecb6dec726903d64e7c3c276e0c1"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Remove build artifacts from the repo",
+   "at": "2026-12-15T15:15:48Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/06f9cf2c1f56b98310413ab105a093b7f9495937"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "HOW_IT_WORKS: IMD bands, work line, why the scale changed",
+   "at": "2026-12-15T15:15:10Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/1824d7e70518eaf3a60b7eb2666b9a94de3e9f41"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Use IMD heat-index colour bands for levels; stricter NWS line for hard outdoor work; validation + docs",
+   "at": "2026-12-15T15:14:50Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/28b56321362e5dcb09fce01209fc83b3c73928ee"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Hindi/English switch, choose between same-name places, mobile layout",
+   "at": "2026-12-15T15:11:46Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/8b8d4b15e8004edf6d5abc806bf286abdf730d97"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Allow manual Pages deploys",
+   "at": "2026-12-15T15:10:19Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/acf8bcb2cab5ccb24f571201a6ab0cc3f919dda3"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Installable package (heat-risk CLI), docs for both audiences, Pages workflow, license",
+   "at": "2026-12-15T15:06:46Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/be261e2c00c35d8a859a04f39c795d553bd31d3a"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "IMD departure-from-normal rule, normals, CLI errors, more tests",
+   "at": "2026-12-15T15:03:58Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/f954b27a67065d36fca8335a40a0778557aa3574"
+  },
+  {
+   "repo": "heat-risk",
+   "title": "Heat Risk India v1: core rules, CLI, web app, tests, validation",
+   "at": "2026-12-15T15:01:07Z",
+   "url": "https://github.com/swastik87871-cell/heat-risk/commit/62db1f82a5932d28582c948486220d645fa675e1"
+  },
+  {
+   "repo": "rank-compass",
+   "title": "Add live site link",
+   "at": "2026-12-15T14:58:21Z",
+   "url": "https://github.com/swastik87871-cell/rank-compass/commit/45060c35bd02804e33e84c6703f28940ad52260d"
+  },
+  {
+   "repo": "rank-compass",
+   "title": "Make the scraper readable, explain it in the guide, add requests to requirements",
+   "at": "2026-12-15T14:50:11Z",
+   "url": "https://github.com/swastik87871-cell/rank-compass/commit/b626e1c48a54286ea520530279247674364a5189"
+  },
+  {
+   "repo": "autosub",
+   "title": "Fix sample cue line break in README",
+   "at": "2026-12-15T14:47:38Z",
+   "url": "https://github.com/swastik87871-cell/autosub/commit/95bdf85da4f2c2a235a856b679b5055fdd645484"
+  },
+  {
+   "repo": "autosub",
+   "title": "Pin PyAV <16 to fix crash on fresh install; add measured results",
+   "at": "2026-12-15T14:47:24Z",
+   "url": "https://github.com/swastik87871-cell/autosub/commit/2c06e1cad7b436d74c6bbce3481cab5f4cc87bf7"
+  }
+ ],
+ "days": {
+  "2026-12-15": 40,
+  "2026-12-16": 1,
+  "2026-12-24": 1,
+  "2026-12-25": 3
+ }
+}
