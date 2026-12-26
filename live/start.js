@@ -19,6 +19,7 @@
 .lv-bar{position:fixed;left:50%;bottom:12px;z-index:2147482000;transform:translateX(-50%);display:flex;align-items:center;gap:2px;max-width:calc(100vw - 20px);overflow:hidden;background:#0B0B0B;color:#EFEDEA;box-shadow:0 0 0 3px #EFEDEA,0 0 0 6px #0B0B0B}
 .lv-bar span{padding:2px 8px 0 12px;color:#B8B3A9;font-size:15.5px}.lv-bar a,.lv-bar button{display:flex;align-items:center;min-height:44px;padding:2px 15px 0;color:#EFEDEA;background:none;border:0;text-decoration:none;font-size:16px;font-weight:650;cursor:pointer;white-space:nowrap}
 .lv-bar a:hover,.lv-bar button:hover{background:#C9FF2E;color:#0B0B0B}.lv :focus-visible{outline:3px solid #C9FF2E;outline-offset:-3px}
+body:has(.modal-bg) .lv-bar{display:none} /* a dialog needs the bottom edge for its own buttons */
 @media(max-width:720px){.lv-bar span{display:none}}@media print{.lv{display:none!important}}@media(prefers-reduced-motion:reduce){.lv-boot{transition:none}.lv-boot>img{animation:none}}`;
   const card = document.createElement('div'); card.className = 'lv lv-boot'; card.setAttribute('role', 'status');
   card.innerHTML = `<img src="${new URL('../rooms/' + o.id + '.webp', base).href}" alt=""><div class="lv-in"><b></b><p>${o.wait || 'This is the real app, running on its own Python inside your browser. The first start takes a few seconds.'}</p><div class="lv-line"><i></i></div><p class="lv-step">Starting</p></div>`; card.querySelector('b').textContent = o.name; card.querySelector('img').onerror = e => e.target.remove();
