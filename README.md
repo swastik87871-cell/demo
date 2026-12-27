@@ -10,6 +10,6 @@ The online versions of FORGE OS, Planner OS and Wapsi. Press a picture to open o
 - **[Planner OS](https://swastik87871-cell.github.io/demo/live/planner/)** ([code](https://github.com/swastik87871-cell/forge-os/tree/friends-edition)): FORGE OS for anyone's exam. Pick JEE, NEET, CA Foundation or your own goal.
 - **[Wapsi](https://swastik87871-cell.github.io/demo/live/wapsi/)**: brings customers back to cafes, salons and gyms. Order as a guest, cook in the kitchen, make the bill.
 
-My other apps are on [my portfolio](https://swastik87871-cell.github.io/swastik-portfolio/).
+My other apps are on [my portfolio](https://swastikbuilds.github.io/).
 
 Author - Swastik
