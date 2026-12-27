@@ -11,9 +11,10 @@ export function wrap(text) {
   return best ? best[1] : text;
 }
 export function group(words) {
-  const cues = []; let cur = []; const say = l => l.map(w => w[2]).join('').trim(), long = text => wrap(text).split('\n').some(l => l.length > MAX_LINE), close = () => { cues.push([cur[0][0], cur.at(-1)[1], say(cur)]); cur = []; };
+  const cues = []; let cur = []; const say = l => l.map(w => w[2]).join('').trim(), close = () => { cues.push([cur[0][0], cur.at(-1)[1], say(cur)]); cur = []; };
   for (const w of words) {
-    if (cur.length && (long(say([...cur, w])) || w[1] - cur[0][0] > MAX_SECONDS)) close();
+    // measure the wrapped lines: 84 letters can split into 45 and 38
+    if (cur.length && (wrap(say([...cur, w])).split('\n').some(l => l.length > MAX_LINE) || w[1] - cur[0][0] > MAX_SECONDS)) close();
     cur.push(w); if (/[.?!।]$/.test(w[2].trimEnd())) close();
   }
   if (cur.length) close(); return cues;
